@@ -91,7 +91,8 @@ export async function createApp({dev=false,cloud=false,panel,env=process.env,loc
     if(panel==='public'&&(env.SCHOOL_ADMIN_EMAIL||env.SCHOOL_ADMIN_PASSWORD_HASH))throw Error('Administrator credentials must not be configured on the public project')
   }
   if((cloud&&preview)||(!preview&&!['production','staging','emulator'].includes(mode)))throw Error('Invalid school runtime mode')
-  const origin=siteOrigin||(preview?`http://127.0.0.1:${env.PORT||5173}`:''),staffOrigin=adminOrigin||origin
+  const canonical=value=>typeof value==='string'?value.trim().replace(/\/+$/,''):value
+  const origin=canonical(siteOrigin||(preview?`http://127.0.0.1:${env.PORT||5173}`:'')),staffOrigin=canonical(adminOrigin||origin)
   if(panel!==undefined&&!cloud)throw Error('Function panel pin requires a hosted runtime')
   app.use(createPanelBoundary({siteOrigin:origin,adminOrigin:staffOrigin,mode,panel}))
   const closeTasks=[]
