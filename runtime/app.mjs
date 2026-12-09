@@ -20,10 +20,11 @@ const readMethod=method=>method==='GET'||method==='HEAD'
 const notFound=res=>res.status(404).type('text').send('Not found.')
 
 function parseOrigin(value,name,mode){
+  const canonical=typeof value==='string'?value.trim().replace(/\/+$/,''):value
   let url
-  try{url=new URL(value)}catch{throw Error(`Set a canonical ${name} for this project`)}
+  try{url=new URL(canonical)}catch{throw Error(`Set a canonical ${name} for this project`)}
   const local=mode==='preview'||mode==='emulator'
-  if(!['https:',...(local?['http:']:[])].includes(url.protocol)||value!==url.origin||
+  if(!['https:',...(local?['http:']:[])].includes(url.protocol)||canonical!==url.origin||
     mode==='preview'&&(url.protocol!=='http:'||!['127.0.0.1','localhost','[::1]'].includes(url.hostname)))throw Error(`Invalid canonical ${name}`)
   return url
 }
