@@ -1,0 +1,186 @@
+.interior {
+  --ip-font:'Nunito School','Manrope School','Segoe UI',Arial,sans-serif;
+  --ip-paper:#fffbf5; --ip-ink:#23324d; --ip-teal:var(--forest,#086b60); --ip-orange:#e87b46; --ip-sun:#f6c65b;
+  --ip-muted:#505e6c; --ip-border:#dddcd6; --ip-wash:#e9f4ed; --ip-tint:#cce5d9;
+  background:var(--ip-paper); color:var(--ip-ink); font:500 1rem/1.65 var(--ip-font); overflow-wrap:anywhere;
+}
+.interior[data-page="gallery"],.interior[data-page="faculty"] {--ip-wash:#f1ecf8;--ip-tint:#e1d3ef}
+.interior[data-page="contact"],.interior[data-page="facilities"] {--ip-wash:#eaf4f8;--ip-tint:#d0e5ed}
+.interior[data-page="admissions"],.interior[data-page="events"] {--ip-wash:#fff0e3;--ip-tint:#f6dac7}
+.interior[data-page="notices"],.interior[data-page="achievements"] {--ip-wash:#fff4d8;--ip-tint:#f0dfb6}
+.interior *, .interior *::before, .interior *::after {box-sizing:border-box}
+.interior .ip-wrap {width:min(calc(100% - clamp(36px,9vw,128px)),1192px);margin-inline:auto}
+.interior .ip-body {padding-block:clamp(34px,4.5vw,68px) clamp(56px,7vw,104px)}
+.interior .ip-body>* {min-width:0}
+.interior.interior :is(h1,h2,h3) {font-family:var(--ip-font);color:var(--ip-ink);font-weight:850;letter-spacing:-.035em;line-height:1.16;text-wrap:pretty}
+.interior h2 {font-size:clamp(1.7rem,3vw,2.6rem);margin:0 0 16px}
+.interior h3 {font-size:clamp(1.2rem,1.8vw,1.5rem);margin:0 0 8px}
+.interior :is(a,button,input,select,textarea,summary):focus-visible {outline:3px solid #2268a0;outline-offset:3px}
+.interior .ip-body :is(button,input,select),.interior .ip-lightbox button {font-family:var(--ip-font)}
+.interior [id] {scroll-margin-top:100px}
+.interior .ip-kicker {display:flex;align-items:center;gap:8px;color:var(--ip-teal);font-size:.74rem;font-weight:850;letter-spacing:.09em;line-height:1.5;text-transform:uppercase}
+.interior .ip-intro {position:relative;isolation:isolate;overflow:hidden;background:var(--ip-wash)}
+.interior .ip-intro::before {content:'';position:absolute;z-index:-1;pointer-events:none;width:48%;height:100%;inset:0 0 auto auto;background-image:radial-gradient(var(--ip-tint) 1.4px,transparent 1.6px);background-size:16px 16px;mask-image:linear-gradient(105deg,transparent,#000)}
+.interior .ip-intro::after {content:'';position:absolute;inset:auto 0 0;height:7px;pointer-events:none;background:radial-gradient(ellipse 12px 6px at 50% 100%,var(--ip-paper) 97%,transparent) center bottom/23px 7px repeat-x}
+.interior .ip-trail {position:relative;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-top:12px;color:#445563;font-weight:650;font-size:.83rem}
+.interior .ip-trail a {display:inline-flex;align-items:center;min-height:34px;text-decoration:none;color:var(--ip-teal)}
+.interior .ip-trail a:hover,.interior .ip-text-button:hover {text-decoration:underline;text-underline-offset:4px}
+.interior .ip-trail svg {flex:none;color:#657581}
+.interior .ip-intro-grid {position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,.42fr);align-items:center;gap:clamp(18px,5vw,76px);padding:clamp(21px,3vw,46px) 0 clamp(39px,4.5vw,70px)}
+.interior .ip-intro-copy {min-width:0;position:relative;z-index:1}
+.interior .ip-badge {display:inline-flex;min-height:32px;padding:5px 13px;border-radius:999px;background:#ffffffc4;border:1px solid var(--ip-tint);letter-spacing:.065em}
+.interior .ip-intro h1 {margin:14px 0 10px;max-width:24ch;font-size:clamp(2.5rem,4.8vw,4.6rem);line-height:1.035;letter-spacing:-.049em;font-weight:900}
+.interior .ip-intro-copy>p {max-width:60ch;margin:0;color:#415365;font-size:clamp(1rem,1.45vw,1.18rem);line-height:1.58;white-space:pre-line}
+.interior .ip-blocks {display:block;justify-self:center;width:min(100%,268px);height:auto}
+.interior .ip-intro-image {width:100%;margin:0;justify-self:end}
+.interior .ip-intro-image img {display:block;width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;border:5px solid #fff;border-radius:26px 26px 32px 13px;box-shadow:5px 6px 0 var(--ip-tint)}
+.interior .ip-state,.interior .ip-intro-copy>.ip-meta {display:inline-flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:16px;padding:5px 11px;color:#25483e;background:#ffffffbb;border-radius:10px;border:1px solid #afc8b9;font-weight:750;font-size:.85rem}
+.interior .ip-state::before {content:'';width:8px;height:8px;border-radius:50%;background:var(--ip-sun);box-shadow:0 0 0 1px #826b30}
+.interior .ip-section-heading {display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
+.interior .ip-section-heading h2 {margin:0}.interior .ip-section-heading .ip-kicker {margin-bottom:6px}
+.interior .ip-reading-grid,.interior .ip-form-layout {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,.78fr);gap:clamp(32px,6vw,92px);align-items:start}
+.interior .ip-reading {max-width:75ch}
+.interior .ip-prose {max-width:72ch;font-size:clamp(1rem,1.3vw,1.13rem);line-height:1.8;color:#3e4d61}
+.interior .ip-prose p {white-space:pre-line;margin:0 0 1.05em}
+.interior .ip-prose p:last-child {margin-bottom:0}
+.interior .ip-body>.ip-prose,.interior .ip-side>.ip-prose {margin:0 0 26px}
+.interior .ip-related,.interior .ip-story-meta,.interior .ip-admission-guide {background:#f1f5ee;border:1px solid #dce5d9;padding:clamp(18px,2.3vw,30px);border-radius:22px}
+.interior .ip-related+.ip-related,.interior .ip-admission-guide+.ip-related {margin-top:18px}
+.interior .ip-related>.ip-kicker,.interior .ip-story-meta>.ip-kicker {margin-bottom:8px}
+.interior .ip-related>a {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:9px 0;border-bottom:1px solid #d5e0d3;color:var(--ip-teal);text-decoration:none;font-weight:750}
+.interior .ip-related>a:last-child {border:0}.interior .ip-related>a:hover {text-decoration:underline;text-underline-offset:4px}
+.interior .ip-chapters {display:grid;gap:12px}
+.interior .ip-chapters>section {display:flex;gap:16px;border-top:1px solid var(--ip-border);padding:20px 0 12px}
+.interior .ip-number {flex:none;width:34px;height:34px;display:grid;place-items:center;font-weight:850;font-variant-numeric:tabular-nums;background:#ffdfbe;color:#734324;border-radius:11px 11px 6px 11px}
+.interior .ip-chapters>section:nth-child(3n + 2) .ip-number {background:#d9e9e2;color:#235f52}
+.interior .ip-chapters>section:nth-child(3n) .ip-number {background:#e8def4;color:#554772}
+.interior .ip-classes {display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.interior .ip-classes li {display:flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid #d0dfd3;background:#fafff9;color:#285b4e;border-radius:10px;font-size:.91rem;font-weight:750}
+.interior .ip-classes svg {flex:none}
+.interior .ip-arrow,.interior .ip-button,.interior .ip-outline,.interior .ip-card-action,.interior .ip-text-button {display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:var(--ip-teal);font-weight:800;font-size:.95rem;line-height:1.4}
+.interior .ip-arrow:hover,.interior .ip-card-link:hover .ip-card-action {text-decoration:underline;text-underline-offset:4px}
+.interior .ip-button,.interior .ip-outline {padding:11px 17px;border:1px solid var(--ip-teal);border-radius:14px;justify-content:center}
+.interior .ip-button {background:var(--ip-teal);color:white}.interior .ip-button:hover {background:#07554e}
+.interior .ip-outline {background:white;margin-top:22px}.interior .ip-outline:hover {background:#eef8f1}
+.interior .ip-text-button {padding:4px 0;background:transparent;border:0;text-decoration:underline;text-underline-offset:4px}
+.interior .ip-links {display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.interior .ip-back {margin-top:30px;padding-top:12px;border-top:1px solid var(--ip-border)}
+.interior .ip-empty {position:relative;display:flex;align-items:flex-start;gap:18px;padding:clamp(21px,3.4vw,42px);background:#fffefd;border:1px dashed #bccbc7;border-radius:22px}
+.interior .ip-empty-icon,.interior .ip-contact-icon {flex:none;display:inline-grid;place-items:center;width:49px;height:49px;border-radius:17px 15px 17px 8px;background:var(--ip-wash);color:var(--ip-teal)}
+.interior .ip-empty h3 {margin:1px 0 6px}.interior .ip-empty p {margin:0;color:var(--ip-muted);max-width:64ch}
+.interior .ip-empty :is(.ip-arrow,.ip-text-button) {margin-top:5px}
+.interior .ip-docs {margin:24px 0}.interior .ip-docs ul {padding:0;margin:0;list-style:none}
+.interior .ip-docs li {display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid var(--ip-border)}
+.interior .ip-docs li svg {flex:none}.interior .ip-docs a,.interior .ip-fine a,.interior .ip-office-extra a {color:var(--ip-teal);text-decoration:underline;text-underline-offset:3px}
+.interior .ip-story-meta>div {border-bottom:1px solid #d5e0d3;padding:9px 0}.interior .ip-story-meta strong,.interior .ip-office-extra strong {display:block;font-weight:800}
+.interior .ip-version,.interior .ip-fine,.interior .ip-result-count {font-size:.88rem;color:var(--ip-muted)}
+.interior .ip-version {margin:0 0 18px}
+
+/* Collection controls stay compact; the photos and captions lead. */
+.interior .ip-gallery-nav {width:fit-content;max-width:100%;display:flex;align-items:center;flex-wrap:wrap;gap:3px;padding:4px;margin:0 0 27px;background:#efede7;border-radius:16px}
+.interior .ip-gallery-nav a {display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:12px;font-weight:800;font-size:.93rem;color:#425461;text-decoration:none}
+.interior .ip-gallery-nav [aria-current=page] {background:white;color:var(--ip-teal);box-shadow:0 1px 4px #23324d1c}
+.interior .ip-gallery-nav a:hover {color:var(--ip-teal);text-decoration:underline;text-underline-offset:3px}
+.interior .ip-filters {display:flex;align-items:end;flex-wrap:wrap;gap:12px;padding:16px;background:#f5f3ed;border:1px solid #e4e1d9;border-radius:18px}
+.interior .ip-filters label {min-width:0;flex:1 1 120px}
+.interior .ip-filters .ip-search {flex:2 1 185px}
+.interior .ip-filters label>span {display:block;margin-bottom:4px;font-size:.85rem;font-weight:800}
+.interior .ip-filters :is(input,select) {display:block;width:100%;min-width:0;min-height:44px;padding:9px 12px;background:white;border:1px solid #9ba7a9;border-radius:10px;color:var(--ip-ink);font-size:1rem;line-height:1.45}
+.interior .ip-search div {position:relative}.interior .ip-search div svg {position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ip-muted);pointer-events:none}
+.interior .ip-search input {padding-left:38px}.interior .ip-result-count {margin:12px 0 19px}
+.interior .ip-tags,.interior .ip-card-meta {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.interior .ip-tags>span,.interior .ip-count {display:inline-flex;align-items:center;gap:5px;border-radius:8px;padding:3px 8px;background:#e4f1eb;font-size:.77rem;line-height:1.4;font-weight:800;color:#276053}
+.interior .ip-tags {margin:0 0 8px}.interior .ip-tags>span {text-transform:capitalize}
+.interior .ip-tags .ip-priority-urgent {background:#ffdfd5;color:#893423}.interior .ip-tags .ip-priority-important {background:#ffecb6;color:#634a16}
+.interior .ip-notices {display:grid;gap:12px}.interior .ip-notice {position:relative;display:grid;grid-template-columns:minmax(105px,.22fr) minmax(0,1fr) 20px;gap:18px;align-items:start;padding:clamp(17px,2vw,25px);background:white;border:1px solid var(--ip-border);border-radius:18px}
+.interior .ip-notice-date {display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:var(--ip-muted);font-weight:750;font-size:.83rem}.interior .ip-notice-date svg {color:var(--ip-teal)}
+.interior .ip-notice a {color:inherit;text-decoration:none}.interior .ip-notice a::after {content:'';position:absolute;inset:0;border-radius:18px}.interior .ip-notice a:hover {text-decoration:underline}
+.interior .ip-notice p,.interior .ip-card p,.interior .ip-profile p,.interior .ip-achievement p {margin:0;color:var(--ip-muted);max-width:65ch}
+.interior .ip-group+.ip-group {margin-top:36px}.interior .ip-group>h2 {font-size:clamp(1.45rem,2.2vw,2rem)}
+.interior .ip-cards,.interior .ip-photos {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2.2vw,27px)}
+.interior .ip-card,.interior .ip-photo,.interior .ip-profile,.interior .ip-achievement,.interior .ip-video {background:white;border:1px solid var(--ip-border);border-radius:20px}
+.interior .ip-card-link {height:100%;display:block;color:inherit;text-decoration:none;border-radius:inherit}
+.interior .ip-card-image,.interior .ip-photo-image {position:relative;display:grid;place-items:center;aspect-ratio:1.49;border-radius:19px 19px 0 0;overflow:hidden;background:var(--ip-wash)}
+.interior .ip-card-image img,.interior .ip-photo-image img {width:100%;height:100%;object-fit:cover;transition:transform .24s ease}
+.interior .ip-card-link:hover img,.interior .ip-photo:hover img {transform:scale(1.025)}
+.interior .ip-count {position:absolute;bottom:11px;left:11px;padding:5px 9px;color:white;background:#23324dec}
+.interior .ip-card-copy {padding:clamp(16px,2vw,24px)}
+.interior .ip-card-meta {margin:0 0 8px;font-size:.83rem;line-height:1.4;font-weight:800;color:#46645f}.interior .ip-card-action {margin-top:8px}
+.interior .ip-profiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.interior .ip-profile,.interior .ip-achievement {display:flex;align-items:flex-start;gap:16px;padding:clamp(17px,2.4vw,28px)}
+.interior .ip-achievement+.ip-achievement {margin-top:14px}
+.interior .ip-profile img,.interior .ip-achievement img {width:clamp(64px,9vw,112px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:15px;flex:none}
+.interior .ip-profile h3 {margin:5px 0}.interior :is(.ip-profile,.ip-achievement) .ip-prose {margin-top:8px;font-size:1rem}
+
+/* Photo viewer, videos and consent-gated embeds. */
+.interior .ip-photo {display:block;align-self:start;width:100%;padding:0;text-align:left;color:inherit;cursor:zoom-in}
+.interior .ip-photo-image>span {position:absolute;bottom:10px;right:10px;display:grid;place-items:center;width:31px;height:31px;border-radius:50%;color:white;background:#23324dd9}
+.interior .ip-photo-caption {display:flex;align-items:baseline;gap:9px;padding:14px 16px;font-size:1rem;line-height:1.45;font-weight:750}
+.interior .ip-photo-caption>span {color:var(--ip-teal);font-size:.78rem;font-weight:850;font-variant-numeric:tabular-nums}
+.interior .ip-lightbox {position:fixed;inset:0;width:min(950px,calc(100% - 24px));max-width:100%;max-height:94dvh;overflow:auto;margin:auto;padding:0;color:#fffaf0;background:#23324d;border:1px solid #617087;border-radius:20px;overscroll-behavior:contain}
+.interior .ip-lightbox::backdrop {background:#121c31d9}
+.interior .ip-lightbox-panel {padding:clamp(12px,2.2vw,26px)}
+.interior .ip-lightbox-top,.interior .ip-lightbox figcaption,.interior .ip-lightbox-controls {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.interior .ip-lightbox-top {font-size:1.15rem;line-height:1.35;font-weight:800}
+.interior .ip-lightbox button,.interior .ip-player button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:8px 13px;border:1px solid #8091a3;border-radius:12px;color:white;background:#334965;font-weight:750}
+.interior .ip-lightbox button:hover {background:#49607a}.interior .ip-lightbox figure {margin:12px 0 0}
+.interior .ip-lightbox figure>img,.interior .ip-photo-unavailable {display:block;width:100%;height:min(57dvh,590px);object-fit:contain;border-radius:12px;background:#172237}
+.interior .ip-photo-unavailable {display:grid;place-items:center}.interior .ip-lightbox figcaption {padding:13px 1px;font-size:.94rem}
+.interior .ip-lightbox figcaption>span:last-child {flex:none;color:#f9d99c;font-variant-numeric:tabular-nums}
+.interior .ip-lightbox-controls {padding-top:12px;border-top:1px solid #52657d}
+.interior .ip-videos {display:grid;gap:18px}.interior .ip-video {display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(16px,3vw,38px);padding:clamp(14px,2vw,24px)}
+.interior .ip-player {position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:var(--ip-wash);border-radius:14px;display:grid;place-items:center;color:var(--ip-teal)}
+.interior .ip-player img,.interior .ip-player iframe {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}.interior .ip-player img {z-index:-1}
+.interior .ip-player button {border-color:white;background:#23324de8}.interior .ip-video-copy h3 {margin-top:7px}
+.interior .ip-video-copy p {margin:8px 0}.interior .ip-video-copy summary {cursor:pointer;color:var(--ip-teal);font-weight:800}.interior .ip-video-copy details .ip-prose {font-size:1rem;margin-top:8px}
+
+/* Contact and admissions: keep the phone and location as visible as the form. */
+.interior .ip-form-layout {grid-template-columns:minmax(230px,.78fr) minmax(0,1.22fr);gap:clamp(24px,4.5vw,72px)}
+.interior .ip-form-layout .public-form {width:100%;min-width:0}
+.interior .ip-office {display:grid;gap:14px;margin-bottom:20px}.interior .ip-office-card {background:white;border-radius:22px;border:1px solid var(--ip-border);padding:clamp(18px,2.3vw,30px)}
+.interior .ip-office-card h2,.interior .ip-admission-guide h2 {font-size:clamp(1.5rem,2.4vw,2rem);margin:10px 0 8px}
+.interior .ip-office-card p,.interior .ip-admission-guide>p {margin:0;color:var(--ip-muted)}
+.interior .ip-office-card address {white-space:pre-line;font-style:normal;color:#415365;max-width:38ch}
+.interior .ip-call {background:#fff2db;border-color:#edddbd}.interior .ip-call .ip-contact-icon {background:#ffdc85;color:#614d1c}
+.interior .ip-location .ip-contact-icon {background:#dfedf3;color:#315b72}.interior .ip-admission-guide .ip-contact-icon {background:#d7e9dc;color:#285b4e}
+.interior .ip-phone-link {display:inline-flex;align-items:center;min-height:44px;margin-top:5px;color:var(--ip-teal);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;font-size:clamp(1.23rem,2.1vw,1.55rem);font-weight:850;letter-spacing:-.02em}
+.interior .ip-location .ip-button {margin-top:16px}.interior .ip-map-option {margin-top:15px;padding-top:9px;border-top:1px solid #dfe5e6}.interior .ip-map-option .ip-fine {line-height:1.5}
+.interior .ip-map {display:block;width:100%;height:240px;border:1px solid #bcccd4;border-radius:13px;margin-top:6px}
+.interior .ip-office-extra>div {display:flex;align-items:baseline;gap:9px;padding-block:4px}.interior .ip-office-extra svg {align-self:flex-start;color:var(--ip-teal);margin-top:4px;flex:none}.interior .ip-office-extra p {white-space:pre-line}
+.interior .ip-admission-guide .ip-section-heading {margin:0}.interior .ip-admission-guide h3 {margin:20px 0 10px;font-size:1.1rem}
+
+@media(min-width:721px){
+  .interior .ip-card:only-child {grid-column:1/-1;max-width:940px;width:100%}
+  .interior .ip-card:only-child .ip-card-link:has(.ip-card-image) {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+  .interior .ip-card:only-child .ip-card-image {width:100%;height:100%;border-radius:19px 0 0 19px;aspect-ratio:1.7}
+  .interior .ip-card:only-child .ip-card-copy {padding:clamp(20px,3vw,38px)}
+}
+@media(max-width:900px){
+  .interior .ip-cards,.interior .ip-photos {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .interior .ip-reading-grid {gap:26px;grid-template-columns:minmax(0,1.5fr) minmax(195px,.75fr)}
+  .interior .ip-form-layout {gap:22px}
+}
+@media(max-width:720px){
+  .interior .ip-form-layout,.interior .ip-reading-grid,.interior .ip-video,.interior .ip-profiles {grid-template-columns:minmax(0,1fr)}
+  .interior .ip-side {max-width:100%}.interior .ip-office {margin-bottom:0}.interior .ip-office+.ip-prose {margin-top:15px}
+  .interior .ip-intro-grid {grid-template-columns:minmax(0,1fr) minmax(100px,.3fr);gap:10px}
+  .interior .ip-intro-illustrated .ip-intro-grid {grid-template-columns:minmax(0,1fr);gap:20px}
+  .interior .ip-intro-image {max-width:530px;justify-self:start}.interior .ip-intro-image img {aspect-ratio:2.2;border-radius:18px}
+  .interior .ip-trail a {min-height:38px}.interior .ip-intro h1 {max-width:none}
+  .interior .ip-filters {gap:10px}
+}
+@media(max-width:560px){
+  .interior .ip-wrap {width:calc(100% - 36px)}.interior .ip-body {padding-block:28px 50px}
+  .interior .ip-trail {padding-top:6px;font-size:.78rem}.interior .ip-intro-grid {display:block;padding:18px 0 35px}
+  .interior .ip-intro-grid>.ip-blocks {position:absolute;top:-7px;right:0;width:69px;opacity:.95}.interior .ip-intro-copy>.ip-badge {max-width:calc(100% - 76px)}
+  .interior .ip-intro-illustrated .ip-intro-grid {display:grid}.interior .ip-intro-illustrated .ip-intro-copy>.ip-badge {max-width:100%}
+  .interior .ip-intro h1 {font-size:clamp(2.3rem,9vw,3rem);margin-top:12px}.interior .ip-intro-copy>p {line-height:1.55}
+  .interior .ip-cards,.interior .ip-photos {grid-template-columns:minmax(0,1fr);gap:18px}
+  .interior .ip-notice {grid-template-columns:minmax(0,1fr);gap:9px}.interior .ip-notice>svg {display:none}
+  .interior .ip-gallery-nav {margin-bottom:21px}.interior .ip-gallery-nav a {padding:7px 13px}
+  .interior .ip-search.ip-search {flex-basis:100%}.interior .ip-filters {padding:12px}.interior .ip-filters label {flex-basis:105px}
+  .interior .ip-empty {display:block;padding:19px}.interior .ip-empty-icon {margin-bottom:10px;width:40px;height:40px}.interior .ip-empty-icon svg {width:22px;height:22px}
+  .interior .ip-card-image,.interior .ip-photo-image {aspect-ratio:1.52}.interior .ip-lightbox-controls button {font-size:.88rem;padding-inline:10px}
+  .interior .ip-section-heading {margin-bottom:15px}.interior .ip-chapters>section {gap:12px}.interior .ip-chapters .ip-number {width:28px;height:28px}
+}
+@media(prefers-reduced-motion:reduce){.interior *, .interior *::before,.interior *::after {animation:none!important;scroll-behavior:auto!important;transition:none!important}}

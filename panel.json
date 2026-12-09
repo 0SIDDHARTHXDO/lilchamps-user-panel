@@ -1,0 +1,7 @@
+{
+  "panel": "public",
+  "folder": "user-panel",
+  "entry": "src/entry-client.tsx",
+  "backend": "realtime",
+  "hosting": "vercel"
+}

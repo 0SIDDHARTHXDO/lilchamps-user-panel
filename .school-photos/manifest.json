@@ -1,0 +1,89 @@
+{
+  "hero": "school-view-02",
+  "photos": [
+    {
+      "slug": "school-view-01",
+      "title": "School photograph 01",
+      "alt": "Wide-format photograph from the school collection.",
+      "width": 1600,
+      "height": 721,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": false
+    },
+    {
+      "slug": "school-view-02",
+      "title": "School photograph 02",
+      "alt": "Wide-format photograph from the school collection.",
+      "width": 1600,
+      "height": 721,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": true
+    },
+    {
+      "slug": "school-view-03",
+      "title": "School photograph 03",
+      "alt": "Wide-format photograph from the school collection.",
+      "width": 1600,
+      "height": 721,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": true
+    },
+    {
+      "slug": "school-view-04",
+      "title": "School photograph 04",
+      "alt": "Landscape-format photograph from the school collection.",
+      "width": 1600,
+      "height": 1204,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": false
+    },
+    {
+      "slug": "school-view-05",
+      "title": "School photograph 05",
+      "alt": "Landscape-format photograph from the school collection.",
+      "width": 1600,
+      "height": 1204,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": false
+    },
+    {
+      "slug": "school-view-06",
+      "title": "School photograph 06",
+      "alt": "Landscape-format photograph from the school collection.",
+      "width": 1600,
+      "height": 1204,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "featured": true
+    }
+  ]
+}

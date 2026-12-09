@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "framework": null,
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "vercel-static",
+  "functions": {
+    "api/index.mjs": {
+      "includeFiles": "{dist/**,.school-photos/**}",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+@font-face{font-family:'Nunito School';src:url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');font-style:normal;font-weight:200 1000;font-display:swap}
+@font-face{font-family:'Manrope School';src:url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');font-style:normal;font-weight:200 800;font-display:swap}
+:root{--display:'Nunito School',ui-rounded,'Segoe UI',sans-serif;--serif:var(--display);--sans:'Manrope School','Segoe UI',sans-serif}
+/* One entrance per visit; decorative motion never occupies or shifts layout. */
+@media(prefers-reduced-motion:no-preference){
+  .play-hero .sun-doodle{animation:sun-greeting 1.05s cubic-bezier(.23,.75,.28,1) both;transform-origin:50% 56%}
+  .play-hero .paper-plane{animation:plane-landing 900ms cubic-bezier(.18,.7,.22,1) both}
+  .photo-note .note-strip i{animation:paint-dab 420ms cubic-bezier(.25,.8,.3,1.2) both}
+  .note-strip i:nth-child(2){animation-delay:80ms}.note-strip i:nth-child(3){animation-delay:160ms}
+  @keyframes sun-greeting{0%{transform:rotate(-13deg) scale(.86)}65%{transform:rotate(12deg) scale(1.03)}100%{transform:rotate(8deg) scale(1)}}
+  @keyframes plane-landing{0%{opacity:.45;transform:translate(-14px,9px) rotate(-7deg)}75%{transform:translate(2px,-2px) rotate(2deg)}100%{opacity:1;transform:none}}
+  @keyframes paint-dab{from{opacity:.65;transform:scale(.62)}to{opacity:1;transform:scale(1)}}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .path-tile .path-icon,.snapshot .little-arrow,.hero-actions .button svg{transition:transform 190ms cubic-bezier(.2,.75,.25,1)}
+  .path-tile:hover .path-icon{transform:translateY(-2px) rotate(-4deg)}
+  .snapshot:hover .little-arrow{transform:translate(2px,-2px)}
+  .hero-actions .button.dark:hover svg{transform:translateX(3px)}
+}
+@media(prefers-reduced-motion:no-preference){.play-title>span,.play-title>strong,.ip-intro-copy h1{animation:little-rise .55s cubic-bezier(.22,.75,.22,1) both}.play-title>strong{animation-delay:85ms}.play-hero .kite-trail{animation:draw-path 1.2s ease-out both}@keyframes little-rise{from{opacity:.7;transform:translateY(.12em)}to{opacity:1;transform:translateY(0)}}@keyframes draw-path{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}}
